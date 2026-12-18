@@ -1,1 +1,1 @@
-# wisielec дена бартосевич
+# wisielec
